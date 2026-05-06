@@ -1,0 +1,138 @@
+{
+  "name": "Relógio de Aetherion",
+  "type": "equipment",
+  "system": {
+    "source": {
+      "custom": "O Crepúsculo de Aetherion",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "description": {
+      "value": "<div class=\"rd__b rd__b--2\"><p>Este relógio de bolso feito de metal estelar parece pulsar em sincronia com o próprio tecido do tempo.</p><p><strong>Manipulação Temporal:</strong> Enquanto estiver sintonizado com este relógio, você pode conjurar a magia <em>Parar o Tempo (Time Stop)</em> sem gastar um espaço de magia. Uma vez que esta propriedade for usada, ela não poderá ser usada novamente até o próximo amanhecer.</p><p><strong>Mestre do Destino:</strong> Se você possuir a característica de classe <em>Portento (Portent)</em>, você ganha um dado de Portento adicional, totalizando 4 dados.</p></div>",
+      "chat": ""
+    },
+    "proficient": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 50000,
+      "denomination": "gp"
+    },
+    "attuned": true,
+    "identified": true,
+    "equipped": true,
+    "rarity": "legendary",
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "self",
+      "reach": null
+    },
+    "properties": [
+      "mgc"
+    ],
+    "attunement": "required",
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "aetherionTimeStop": {
+        "_id": "aetherionTimeStop",
+        "type": "cast",
+        "name": "Conjurar Parar o Tempo",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": 1,
+              "target": ""
+            }
+          ]
+        },
+        "description": {
+          "value": "Você para o fluxo do tempo para todos, exceto para si mesmo. O tempo para por 1d4 + 1 turnos."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "relogio-de-aetherion",
+    "unidentified": {
+      "description": "Um relógio antigo que emite um tique-taque hipnotizante."
+    },
+    "container": null,
+    "crewed": false,
+    "armor": {}
+  },
+  "img": "icons/tools/instruments/pocket-watch-silver.webp",
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "5.1.9",
+    "coreVersion": "13.350",
+    "createdTime": 1778074620463,
+    "modifiedTime": 1778074620463,
+    "lastModifiedBy": "ChaveiroAI"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  }
+}
